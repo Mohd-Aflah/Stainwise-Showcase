@@ -80,6 +80,8 @@ Mean of the right answers over the tissues. The recipe in use was chosen with ot
 
 ## Documentation
 
+Read the [research paper](https://stainwise.aflah.xyz/docs/paper): question, method, data, results, failures and references.
+
 The full documentation is on the website: [overview](https://stainwise.aflah.xyz/docs/overview), [how to use it](https://stainwise.aflah.xyz/docs/using), [architecture](https://stainwise.aflah.xyz/docs/architecture), [data](https://stainwise.aflah.xyz/docs/data), [the model](https://stainwise.aflah.xyz/docs/model), [testing](https://stainwise.aflah.xyz/docs/testing), [operations](https://stainwise.aflah.xyz/docs/operations), [model card](https://stainwise.aflah.xyz/docs/card) and [limits and licences](https://stainwise.aflah.xyz/docs/limits).
 
 <div align="center">
