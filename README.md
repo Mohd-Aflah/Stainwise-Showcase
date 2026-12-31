@@ -9,6 +9,8 @@
 
 No account needed. The model runs in your browser. Works on desktop and phone, in light and dark.
 
+This repository is a showcase. The source code is private.
+
 </div>
 
 ---
